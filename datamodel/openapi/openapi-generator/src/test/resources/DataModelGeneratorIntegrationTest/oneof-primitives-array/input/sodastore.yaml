@@ -29,7 +29,7 @@ components:
   schemas:
     OneOfPrimitivesArray:
       type: object
-      anyOf:
+      oneOf:
         - type: string
         - type: object
           additionalProperties: true

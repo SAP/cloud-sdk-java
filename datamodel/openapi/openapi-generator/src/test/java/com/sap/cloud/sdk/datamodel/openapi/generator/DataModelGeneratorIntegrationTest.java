@@ -321,9 +321,9 @@ class DataModelGeneratorIntegrationTest
     }
 
     // Add these annotations to regenerate all sources
-    @ParameterizedTest
+    // @ParameterizedTest
     // @EnumSource( TestCase.class ) // use this to regenerate all...
-    @EnumSource( value = TestCase.class, names = { "ONEOF_PRIMITIVES_ARRAY" } ) // ...and this one to only generate specific ones
+    // @EnumSource( value = TestCase.class, names = { "ONEOF_PRIMITIVES_ARRAY" } ) // ...and this one to only generate specific ones
     void generateDataModelForComparison( final TestCase testCase )
     {
         final Path inputDirectory = getInputDirectory(testCase);
