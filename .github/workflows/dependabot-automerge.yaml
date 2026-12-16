@@ -20,10 +20,10 @@ jobs:
     steps:
       - name: 'Create GitHub App Token'
         id: app-token
-        uses: actions/create-github-app-token@v3
+        uses: actions/create-github-app-token@v1
         with:
-          client-id: ${{ secrets.SAP_CLOUD_SDK_BOT_CLIENT_ID }}
-          private-key: ${{ secrets.SAP_CLOUD_SDK_BOT_PRIVATE_KEY }}
+          app-id: ${{ secrets.CLOUD_SDK_BOT_APP_ID }}
+          private-key: ${{ secrets.CLOUD_SDK_BOT_PRIVATE_KEY }}
           owner: SAP
           repositories: cloud-sdk-java
           permission-contents: write
