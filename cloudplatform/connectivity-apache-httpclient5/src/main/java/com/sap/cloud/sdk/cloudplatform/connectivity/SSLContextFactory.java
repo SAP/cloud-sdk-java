@@ -38,7 +38,10 @@ class SSLContextFactory
         @Nullable
         final String trustStorePassword = System.getProperty("javax.net.ssl.trustStorePassword");
 
-        JDK_TRUST_STORE_METADATA = new KeyStoreMetadata(trustStoreFile, trustStorePassword);
+        @Nullable
+        final String trustStoreType = System.getProperty("javax.net.ssl.trustStoreType");
+
+        JDK_TRUST_STORE_METADATA = new KeyStoreMetadata(trustStoreFile, trustStorePassword, trustStoreType);
     }
 
     private final SSLContextBuilder sslContextBuilder;
@@ -128,7 +131,8 @@ class SSLContextFactory
         throws IOException,
             GeneralSecurityException
     {
-        final KeyStore keyStore = KeyStore.getInstance(KeyStore.getDefaultType());
+        final String trustStoreType = keyStoreMetadata.getType().getOrElse(KeyStore.getDefaultType());
+        final KeyStore keyStore = KeyStore.getInstance(trustStoreType);
 
         final File canonicalFile = keyStoreMetadata.getFilePath().getCanonicalFile();
         final Option<String> maybePassword = keyStoreMetadata.getPassword();
@@ -172,10 +176,17 @@ class SSLContextFactory
         File filePath;
         @Nullable
         String password;
+        @Nullable
+        String type;
 
         Option<String> getPassword()
         {
             return Option.of(password);
+        }
+
+        Option<String> getType()
+        {
+            return Option.of(type);
         }
     }
 }
