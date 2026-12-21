@@ -88,7 +88,7 @@
 		<codeAnalysisExclusions>**/testclasses/**</codeAnalysisExclusions>
 		<!--  Non-essential dependencies  -->
 		<jco-api.version>4.87.9</jco-api.version>
-		<jackson.version>2.23.0</jackson.version>
+		<jackson.version>2.23.1</jackson.version>
 		<jackson.annotations.version>2.23</jackson.annotations.version>
 		<!--  WordUtils used twice in OData generator  -->
 		<json.version>20260814</json.version>
@@ -108,7 +108,7 @@
 		<codemodel.version>2.6</codemodel.version>
 		<olingo-v4.version>5.0.0</olingo-v4.version>
 		<olingo-v2.version>2.0.13</olingo-v2.version>
-		<maven-plugin.version>3.10.2</maven-plugin.version>
+		<maven-plugin.version>3.10.3</maven-plugin.version>
 		<maven-plugin-annotations.version>3.16.0</maven-plugin-annotations.version>
 		<maven-plugin-testing.version>3.5.1</maven-plugin-testing.version>
 		<caffeine.version>3.3.1</caffeine.version>
@@ -121,8 +121,8 @@
 		<bouncycastle.version>1.87</bouncycastle.version>
 		<jakarta-activation.version>2.1.0</jakarta-activation.version>
 		<qdox.version>2.2.0</qdox.version>
-		<wiremock.version>3.13.2</wiremock.version>
-		<handlebars.version>4.5.8</handlebars.version>
+		<wiremock.version>3.13.3</wiremock.version>
+		<handlebars.version>4.6.1</handlebars.version>
 		<commons-text.version>1.15.0</commons-text.version>
 		<checkstyle.version>12.3.1</checkstyle.version>
 		<byte-buddy.version>1.18.17</byte-buddy.version>
