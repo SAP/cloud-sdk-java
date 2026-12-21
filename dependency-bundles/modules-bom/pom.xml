@@ -33,7 +33,7 @@
 		</repository>
 		<snapshotRepository>
 			<id>artifactory-snapshots</id>
-			<url>https://common.repositories.cloud.sap/artifactory/build-snapshots-cloudsdk</url>
+			<url>${env.ARTIFACTORY_URL}/artifactory/cloud-sdk-java</url>
 		</snapshotRepository>
 	</distributionManagement>
 	<scm>
