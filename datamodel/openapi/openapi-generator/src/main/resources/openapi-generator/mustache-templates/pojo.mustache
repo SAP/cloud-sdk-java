@@ -120,6 +120,24 @@ public class {{classname}} {{#parent}}extends {{{.}}} {{/parent}}{{#vendorExtens
     this.{{name}} = {{name}}{{#isByteArray}}.clone(){{/isByteArray}};
     return this;
   }
+  {{/isReadOnly}}
+  {{#isReadOnly}}
+  {{#required}}
+
+  /**
+   * Set the {{name}} of this {@link {{classname}}} instance and return the same instance.
+   * This field is read-only in the API, but a setter is required for the step builder.
+   *
+   * @param {{name}}  {{#description}}{{description}}{{/description}}{{^description}}The {{name}} of this {@link {{classname}}}{{/description}}
+   * @return The same instance of this {@link {{classname}}} class
+   */
+  @Nonnull public {{classname}} {{name}}( @Nonnull final {{{datatypeWithEnum}}} {{name}}) {
+    this.{{name}} = {{name}}{{#isByteArray}}.clone(){{/isByteArray}};
+    return this;
+  }
+  {{/required}}
+  {{/isReadOnly}}
+  {{^isReadOnly}}
   {{#isArray}}
   {{^vendorExtensions.isPrimitiveArray}}
   /**
@@ -243,6 +261,20 @@ public class {{classname}} {{#parent}}extends {{{.}}} {{/parent}}{{#vendorExtens
   public void {{setter}}( {{#isNullable}}@Nullable{{/isNullable}}{{^isNullable}}{{#required}}@Nonnull{{/required}}{{^required}}@Nullable{{/required}}{{/isNullable}} final {{{datatypeWithEnum}}} {{name}}) {
     this.{{name}} = {{name}};
   }
+  {{/isReadOnly}}
+  {{#isReadOnly}}
+  {{#required}}
+
+  /**
+   * Set the {{name}} of this {@link {{classname}}} instance.
+   * This field is read-only in the API, but a setter is required for deserialization.
+   *
+   * @param {{name}}  {{#description}}{{description}}{{/description}}{{^description}}The {{name}} of this {@link {{classname}}}{{/description}}
+   */
+  public void {{setter}}( @Nonnull final {{{datatypeWithEnum}}} {{name}}) {
+    this.{{name}} = {{name}};
+  }
+  {{/required}}
   {{/isReadOnly}}
   {{/vars}}
 
