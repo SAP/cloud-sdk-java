@@ -37,7 +37,8 @@ class DataModelGeneratorApacheIntegrationTest extends DataModelGeneratorIntegrat
             "OAS31_NULLABLE_REF",
             "OAS30_EXCLUSIVE_MIN_MAX",
             "OAS31_COMPONENTS_PATH_ITEMS",
-            "ONEOF_PRIMITIVES_ARRAY" } )
+            "ONEOF_PRIMITIVES_ARRAY",
+            "READONLY_REQUIRED_FIELD" } )
     void integrationTests( final TestCase testCase, @TempDir final Path path )
         throws Throwable
     {
@@ -92,7 +93,8 @@ class DataModelGeneratorApacheIntegrationTest extends DataModelGeneratorIntegrat
     //          "OAS31_REF_WITH_SIBLING",
     //          "OAS31_NULLABLE_REF",
     //          "OAS30_EXCLUSIVE_MIN_MAX",
-    //          "OAS31_COMPONENTS_PATH_ITEMS"
+    //          "OAS31_COMPONENTS_PATH_ITEMS",
+    //          "READONLY_REQUIRED_FIELD"
     //      })
     // @EnumSource( value = TestCase.class, names = { "API_CLASS_VENDOR_EXTENSION_YAML" } ) // ...and this one to only generate specific ones
     @Override

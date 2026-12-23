@@ -264,6 +264,17 @@ class DataModelGeneratorIntegrationTest
             false,
             5,
             Map.of("useOneOfCreators", "true", "useOneOfInterfaces", "true"),
+            Map.of()),
+        READONLY_REQUIRED_FIELD(
+            "readonly-required-field",
+            "sodastore.yaml",
+            "com.sap.cloud.sdk.services.readonlyrequiredfield.api",
+            "com.sap.cloud.sdk.services.readonlyrequiredfield.model",
+            ApiMaturity.RELEASED,
+            false,
+            true,
+            3,
+            Map.of("aiSdkConstructor", "true"),
             Map.of());
 
         final String testCaseName;
