@@ -91,7 +91,6 @@ class MavenModuleReader:
         self._release_audience: Optional[ReleaseAudience] = None
         self._release_maturity: Optional[ReleaseMaturity] = None
         self._pom_file: Path = pom_file
-        self._exclude_from_blackduck_scan: Optional[bool] = None
         self._parent_group_id: Optional[str] = None
         self._parent_artifact_id: Optional[str] = None
 
@@ -136,7 +135,6 @@ class MavenModuleReader:
                            self._release_audience,
                            self._release_maturity,
                            self._pom_file,
-                           self._exclude_from_blackduck_scan,
                            self._parent_group_id,
                            self._parent_artifact_id)
 
@@ -175,11 +173,6 @@ class MavenModuleReader:
         self._release_audience = ReleaseAudience(self._find_or_raise(properties_root, "x-sap-release-audience").text)
         self._release_maturity = ReleaseMaturity(self._find_or_raise(properties_root, "x-sap-release-maturity").text)
 
-        exclude_from_blackduck_scan_element: XmlTree = self._find(properties_root,
-                                                                    "x-sap-exclude-from-blackduck-scan")
-        if exclude_from_blackduck_scan_element is not None:
-            self._exclude_from_blackduck_scan = bool(exclude_from_blackduck_scan_element.text)
-
     def _verify(self) -> None:
         missing_properties: List[str] = []
 
@@ -197,9 +190,6 @@ class MavenModuleReader:
 
         if self._release_maturity is None:
             missing_properties.append("releaseMaturity")
-
-        if self._exclude_from_blackduck_scan is None:
-            self._exclude_from_blackduck_scan = False
 
         if self._parent_group_id is not None and self._parent_artifact_id is None:
             missing_properties.append("parentArtifactId")

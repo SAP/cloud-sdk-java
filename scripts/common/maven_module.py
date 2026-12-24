@@ -13,7 +13,6 @@ class MavenModule:
                  release_audience: ReleaseAudience,
                  release_maturity: ReleaseMaturity,
                  pom_file: Path,
-                 exclude_from_blackduck_scan: bool = False,
                  parent_group_id: Optional[str] = None,
                  parent_artifact_id: Optional[str] = None):
         self._group_id: str = group_id
@@ -21,7 +20,6 @@ class MavenModule:
         self._packaging: str = packaging
         self._release_audience: ReleaseAudience = release_audience
         self._release_maturity: ReleaseMaturity = release_maturity
-        self._exclude_from_blackduck_scan: bool = exclude_from_blackduck_scan
         self._pom_file: Path = pom_file
         self._parent_group_id: str = "" if parent_group_id is None else parent_group_id
         self._parent_artifact_id: str = "" if parent_artifact_id is None else parent_artifact_id
@@ -49,10 +47,6 @@ class MavenModule:
     @property
     def release_maturity(self) -> ReleaseMaturity:
         return self._release_maturity
-
-    @property
-    def is_excluded_from_blackduck_scan(self) -> bool:
-        return self._exclude_from_blackduck_scan
 
     @property
     def pom_file(self) -> Path:
@@ -86,7 +80,6 @@ class MavenModule:
             "pomFile": str(self.pom_file).replace("\\", "/"),
             "parentGroupId": self.parent_group_id,
             "parentArtifactId": self.parent_artifact_id,
-            "excludeFromBlackDuckScan": self.is_excluded_from_blackduck_scan,
         }
 
     @staticmethod
@@ -97,6 +90,5 @@ class MavenModule:
                            ReleaseAudience(str(dictionary["releaseAudience"])),
                            ReleaseMaturity(str(dictionary["releaseMaturity"])),
                            Path(str(dictionary["pomFile"])),
-                           bool(dictionary["excludeFromBlackDuckScan"]),
                            str(dictionary["parentGroupId"]),
                            str(dictionary["parentArtifactId"]))
