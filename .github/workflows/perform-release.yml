@@ -61,7 +61,7 @@ jobs:
           pr-ref: ${{ steps.determine-branch-names.outputs.CODE_BRANCH_NAME }}
           excluded-check-runs: |
             {
-              \"Continuous Integration\": [\"Run BlackDuck Scan\", \"Run Security Rating\"], 
+              \"Continuous Integration\": [\"Run Security Rating\"], 
               \"dependabot merger\": [] 
             }
 
@@ -71,7 +71,6 @@ jobs:
         with:
           workflow: 'Continuous Integration'
           sha: ${{ steps.determine-branch-names.outputs.RELEASE_COMMIT }}
-          excluded-jobs: '["Run BlackDuck Scan"]'
 
       - name: 'Create GitHub App Token'
         id: app-token
