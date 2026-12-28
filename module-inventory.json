@@ -7,8 +7,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "archetypes/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk",
-    "parentArtifactId": "sdk-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "sdk-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.archetypes",
@@ -18,8 +17,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "archetypes/spring-boot3/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.archetypes",
-    "parentArtifactId": "archetypes-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "archetypes-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.archetypes",
@@ -29,8 +27,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "archetypes/spring-boot4/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.archetypes",
-    "parentArtifactId": "archetypes-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "archetypes-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.cloudplatform",
@@ -40,8 +37,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "cloudplatform/caching/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.cloudplatform",
-    "parentArtifactId": "cloudplatform-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "cloudplatform-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.cloudplatform",
@@ -51,8 +47,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "cloudplatform/cloudplatform-connectivity/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.cloudplatform",
-    "parentArtifactId": "cloudplatform-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "cloudplatform-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.cloudplatform",
@@ -62,8 +57,7 @@
     "releaseMaturity": "Deprecated",
     "pomFile": "cloudplatform/cloudplatform-connectivity-scp-cf/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.cloudplatform",
-    "parentArtifactId": "cloudplatform-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "cloudplatform-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.cloudplatform",
@@ -73,8 +67,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "cloudplatform/cloudplatform-core/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.cloudplatform",
-    "parentArtifactId": "cloudplatform-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "cloudplatform-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.cloudplatform",
@@ -84,8 +77,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "cloudplatform/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk",
-    "parentArtifactId": "sdk-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "sdk-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.cloudplatform",
@@ -95,8 +87,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "cloudplatform/connectivity-apache-httpclient4/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.cloudplatform",
-    "parentArtifactId": "cloudplatform-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "cloudplatform-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.cloudplatform",
@@ -106,8 +97,7 @@
     "releaseMaturity": "Beta",
     "pomFile": "cloudplatform/connectivity-apache-httpclient5/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.cloudplatform",
-    "parentArtifactId": "cloudplatform-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "cloudplatform-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.cloudplatform",
@@ -117,8 +107,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "cloudplatform/connectivity-destination-service/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.cloudplatform",
-    "parentArtifactId": "cloudplatform-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "cloudplatform-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.cloudplatform",
@@ -128,8 +117,7 @@
     "releaseMaturity": "Beta",
     "pomFile": "cloudplatform/connectivity-dwc/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.cloudplatform",
-    "parentArtifactId": "cloudplatform-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "cloudplatform-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.cloudplatform",
@@ -139,8 +127,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "cloudplatform/connectivity-fips-sample/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.cloudplatform",
-    "parentArtifactId": "cloudplatform-parent",
-    "excludeFromBlackDuckScan": true
+    "parentArtifactId": "cloudplatform-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.cloudplatform",
@@ -150,8 +137,7 @@
     "releaseMaturity": "Beta",
     "pomFile": "cloudplatform/connectivity-oauth/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.cloudplatform",
-    "parentArtifactId": "cloudplatform-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "cloudplatform-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.cloudplatform",
@@ -161,8 +147,7 @@
     "releaseMaturity": "Beta",
     "pomFile": "cloudplatform/connectivity-ztis/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.cloudplatform",
-    "parentArtifactId": "cloudplatform-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "cloudplatform-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.cloudplatform",
@@ -172,8 +157,7 @@
     "releaseMaturity": "Deprecated",
     "pomFile": "cloudplatform/dwc-cf/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.cloudplatform",
-    "parentArtifactId": "cloudplatform-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "cloudplatform-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.cloudplatform",
@@ -183,8 +167,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "cloudplatform/resilience/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.cloudplatform",
-    "parentArtifactId": "cloudplatform-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "cloudplatform-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.cloudplatform",
@@ -194,8 +177,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "cloudplatform/resilience-api/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.cloudplatform",
-    "parentArtifactId": "cloudplatform-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "cloudplatform-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.cloudplatform",
@@ -205,8 +187,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "cloudplatform/resilience4j/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.cloudplatform",
-    "parentArtifactId": "cloudplatform-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "cloudplatform-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.cloudplatform",
@@ -216,8 +197,7 @@
     "releaseMaturity": "Deprecated",
     "pomFile": "cloudplatform/scp-cf/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.cloudplatform",
-    "parentArtifactId": "cloudplatform-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "cloudplatform-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.cloudplatform",
@@ -227,8 +207,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "cloudplatform/security/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.cloudplatform",
-    "parentArtifactId": "cloudplatform-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "cloudplatform-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.cloudplatform",
@@ -238,8 +217,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "cloudplatform/servlet-jakarta/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.cloudplatform",
-    "parentArtifactId": "cloudplatform-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "cloudplatform-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.cloudplatform",
@@ -249,8 +227,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "cloudplatform/tenant/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.cloudplatform",
-    "parentArtifactId": "cloudplatform-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "cloudplatform-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.datamodel",
@@ -260,8 +237,7 @@
     "releaseMaturity": "Beta",
     "pomFile": "datamodel/datamodel-metadata-generator/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.datamodel",
-    "parentArtifactId": "datamodel-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "datamodel-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.datamodel",
@@ -271,8 +247,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "datamodel/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk",
-    "parentArtifactId": "sdk-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "sdk-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.datamodel",
@@ -282,8 +257,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "datamodel/fluent-result/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.datamodel",
-    "parentArtifactId": "datamodel-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "datamodel-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.datamodel",
@@ -293,8 +267,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "datamodel/odata/odata-api-sample/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.datamodel",
-    "parentArtifactId": "odata-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "odata-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.datamodel",
@@ -304,8 +277,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "datamodel/odata-client/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.datamodel",
-    "parentArtifactId": "datamodel-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "datamodel-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.datamodel",
@@ -315,8 +287,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "datamodel/odata/odata-core/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.datamodel",
-    "parentArtifactId": "odata-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "odata-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.datamodel",
@@ -326,8 +297,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "datamodel/odata/odata-generator/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.datamodel",
-    "parentArtifactId": "odata-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "odata-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.datamodel",
@@ -337,8 +307,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "datamodel/odata/odata-generator-maven-plugin/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.datamodel",
-    "parentArtifactId": "odata-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "odata-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.datamodel",
@@ -348,8 +317,7 @@
     "releaseMaturity": "Beta",
     "pomFile": "datamodel/odata-generator-utility/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.datamodel",
-    "parentArtifactId": "datamodel-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "datamodel-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.datamodel",
@@ -359,8 +327,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "datamodel/odata/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.datamodel",
-    "parentArtifactId": "datamodel-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "datamodel-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.datamodel",
@@ -370,8 +337,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "datamodel/odata-v4/odata-v4-api-sample/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.datamodel",
-    "parentArtifactId": "odata-v4-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "odata-v4-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.datamodel",
@@ -381,8 +347,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "datamodel/odata-v4/odata-v4-core/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.datamodel",
-    "parentArtifactId": "odata-v4-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "odata-v4-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.datamodel",
@@ -392,8 +357,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "datamodel/odata-v4/odata-v4-generator/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.datamodel",
-    "parentArtifactId": "odata-v4-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "odata-v4-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.datamodel",
@@ -403,8 +367,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "datamodel/odata-v4/odata-v4-generator-maven-plugin/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.datamodel",
-    "parentArtifactId": "odata-v4-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "odata-v4-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.datamodel",
@@ -414,8 +377,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "datamodel/odata-v4/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.datamodel",
-    "parentArtifactId": "datamodel-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "datamodel-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.datamodel",
@@ -425,8 +387,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "datamodel/openapi/openapi-api-sample/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.datamodel",
-    "parentArtifactId": "openapi-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "openapi-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.datamodel",
@@ -436,8 +397,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "datamodel/openapi/openapi-api-apache-sample/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.datamodel",
-    "parentArtifactId": "openapi-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "openapi-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.datamodel",
@@ -447,8 +407,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "datamodel/openapi/openapi-core/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.datamodel",
-    "parentArtifactId": "openapi-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "openapi-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.datamodel",
@@ -458,8 +417,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "datamodel/openapi/openapi-core-apache/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.datamodel",
-    "parentArtifactId": "openapi-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "openapi-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.datamodel",
@@ -469,8 +427,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "datamodel/openapi/openapi-generator/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.datamodel",
-    "parentArtifactId": "openapi-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "openapi-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.datamodel",
@@ -480,8 +437,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "datamodel/openapi/openapi-generator-maven-plugin/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.datamodel",
-    "parentArtifactId": "openapi-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "openapi-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.datamodel",
@@ -491,8 +447,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "datamodel/openapi/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.datamodel",
-    "parentArtifactId": "datamodel-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "datamodel-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.datamodel",
@@ -502,8 +457,7 @@
     "releaseMaturity": "Deprecated",
     "pomFile": "datamodel/soap/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.datamodel",
-    "parentArtifactId": "datamodel-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "datamodel-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.s4hana",
@@ -513,8 +467,7 @@
     "releaseMaturity": "Deprecated",
     "pomFile": "s4hana/rfc/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.s4hana",
-    "parentArtifactId": "s4hana-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "s4hana-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.s4hana",
@@ -524,8 +477,7 @@
     "releaseMaturity": "Deprecated",
     "pomFile": "s4hana/s4hana-connectivity/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.s4hana",
-    "parentArtifactId": "s4hana-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "s4hana-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.s4hana",
@@ -535,8 +487,7 @@
     "releaseMaturity": "Deprecated",
     "pomFile": "s4hana/s4hana-core/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk.s4hana",
-    "parentArtifactId": "s4hana-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "s4hana-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk.s4hana",
@@ -546,8 +497,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "s4hana/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk",
-    "parentArtifactId": "sdk-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "sdk-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk",
@@ -557,8 +507,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "dependency-bundles/bom/pom.xml",
     "parentGroupId": "",
-    "parentArtifactId": "",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": ""
   },
   {
     "groupId": "com.sap.cloud.sdk",
@@ -568,8 +517,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "dependency-bundles/sdk-core/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk",
-    "parentArtifactId": "sdk-parent",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": "sdk-parent"
   },
   {
     "groupId": "com.sap.cloud.sdk",
@@ -579,8 +527,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "dependency-bundles/modules-bom/pom.xml",
     "parentGroupId": "",
-    "parentArtifactId": "",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": ""
   },
   {
     "groupId": "com.sap.cloud.sdk",
@@ -590,8 +537,7 @@
     "releaseMaturity": "Stable",
     "pomFile": "pom.xml",
     "parentGroupId": "",
-    "parentArtifactId": "",
-    "excludeFromBlackDuckScan": false
+    "parentArtifactId": ""
   },
   {
     "groupId": "com.sap.cloud.sdk",
@@ -601,7 +547,6 @@
     "releaseMaturity": "Stable",
     "pomFile": "testutil/pom.xml",
     "parentGroupId": "com.sap.cloud.sdk",
-    "parentArtifactId": "sdk-parent",
-    "excludeFromBlackDuckScan": true
+    "parentArtifactId": "sdk-parent"
   }
 ]

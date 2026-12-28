@@ -21,11 +21,6 @@ on:
         required: false
         type: boolean
         default: false
-      run-blackduck-scan:
-        description: "Run BlackDuck Scan"
-        required: false
-        type: boolean
-        default: false
       run-security-rating:
         description: "Run Security Rating"
         required: false
@@ -416,24 +411,6 @@ jobs:
               echo "Project generated from archetype '${{ matrix.task.archetype }}' does not contain a .gitignore file."
               exit 1
           fi
-
-  blackduck:
-    name: "Run BlackDuck Scan"
-    if: ${{ github.event.inputs.run-blackduck-scan == 'true' }}
-    needs: [ context ]
-    runs-on: ubuntu-latest
-    permissions:
-      contents: read
-    steps:
-      - name: "Checkout repository"
-        uses: actions/checkout@v7
-        with:
-          ref: ${{ needs.context.outputs.commit }}
-
-      - name: "Scan With Black Duck"
-        uses: ./.github/actions/scan-with-blackduck
-        with:
-          token: ${{ secrets.BLACKDUCK_TOKEN }}
 
   security-rating:
     name: "Run Security Rating"
