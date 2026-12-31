@@ -17,13 +17,13 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read # all write operations use app token
+      id-token: write # needed to authenticate the GitHub App via workload federation
     steps:
       - name: 'Create GitHub App Token'
         id: app-token
-        uses: actions/create-github-app-token@v1
+        uses: actions/create-github-app-token@v3
         with:
-          app-id: ${{ secrets.CLOUD_SDK_BOT_APP_ID }}
-          private-key: ${{ secrets.CLOUD_SDK_BOT_PRIVATE_KEY }}
+          client-id: ${{ vars.CLOUD_SDK_BOT_CLIENT_ID }}
           owner: SAP
           repositories: cloud-sdk-java
           permission-contents: write
